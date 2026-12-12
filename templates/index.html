@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050b1a">
+  <title>Ali Haider | Full-Stack Developer (Python, Flask, PostgreSQL)</title>
+  <meta name="description" content="Ali Haider is a full-stack developer and BS Software Engineering student. Builder of SmartBiz, a live point-of-sale and business management app, and an airplane monitoring dashboard.">
+  <link rel="canonical" href="{{ request.url_root }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ali Haider | Full-Stack Developer">
+  <meta property="og:description" content="Python, Flask and PostgreSQL developer. Builder of SmartBiz, a live business management and POS app.">
+  <meta property="og:image" content="{{ url_for('static', filename='images/og-card.png', _external=True) }}">
+  <meta property="og:url" content="{{ request.url_root }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="{{ url_for('static', filename='images/favicon.svg') }}" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{{ url_for('static', filename='images/apple-touch-icon.png') }}">
+  <link rel="preload" href="{{ url_for('static', filename='fonts/space-grotesk-latin-700-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ url_for('static', filename='fonts/inter-latin-400-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=4">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ali Haider",
+    "jobTitle": "Full-Stack Developer",
+    "email": "mailto:reyankhandawar555@gmail.com",
+    "telephone": "+923315313694",
+    "alumniOf": "The Islamia University of Bahawalpur",
+    "knowsAbout": ["Python", "Flask", "PostgreSQL", "JavaScript", "Progressive Web Apps"],
+    "sameAs": ["https://github.com/Alihaider0055", "https://www.linkedin.com/in/ali-haider-416760267/", "https://www.fiverr.com/reyankhan555"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Ali Haider, back to top">
+      <span class="brand-mark" aria-hidden="true">AH</span>
+      <span class="brand-name">Ali Haider</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#stack">Stack</a>
+      <a href="#next">What's next</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO ------------------------------------------------------------ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="beams" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <p class="hero-hello">Full-stack developer from Pakistan</p>
+          <h1 id="hero-title">Ali Haider</h1>
+          <p class="hero-lead">I build business software that runs in the browser and installs on the phone: Python and Flask on the server, PostgreSQL for the data, and fast, clear screens for the people who use it every day.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">See my work</a>
+            <a class="btn btn-whatsapp" href="https://wa.me/923315313694?text=Hi%20Ali%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener">
+              <img src="{{ url_for('static', filename='icons/social/whatsapp.svg') }}" alt="" width="18" height="18">
+              Chat on WhatsApp
+            </a>
+          </div>
+          <dl class="hero-facts">
+            <div><dt>Live product</dt><dd>SmartBiz POS</dd></div>
+            <div><dt>Degree</dt><dd>BS Software Engineering</dd></div>
+            <div><dt>Open to</dt><dd>Jobs, internships, freelance</dd></div>
+          </dl>
+        </div>
+        <figure class="hero-portrait">
+          <div class="portrait-halo" aria-hidden="true"></div>
+          <picture>
+            <source srcset="{{ url_for('static', filename='images/ali-haider.webp') }}" type="image/webp">
+            <img src="{{ url_for('static', filename='images/ali-haider.png') }}" alt="Portrait of Ali Haider" width="600" height="600" fetchpriority="high">
+          </picture>
+          <figcaption class="portrait-badge">
+            <span class="pulse" aria-hidden="true"></span>
+            Available for new projects
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- WORK ------------------------------------------------------------- -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="work-title">Selected work</h2>
+          <p>Two complete projects: one running in production for real shops, one built for live flight monitoring.</p>
+        </header>
+
+        <!-- SmartBiz -->
+        <article class="case" aria-labelledby="smartbiz-title">
+          <div class="case-visual">
+            <div class="device-browser" data-gallery>
+              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>smartbiz-er4j.onrender.com</span></div>
+              <div class="browser-screen">
+                <img class="shot is-active" data-shot="dashboard" src="{{ url_for('static', filename='images/projects/smartbiz-dashboard.webp') }}" alt="SmartBiz dashboard with today's sales, monthly revenue, customer dues and a seven-day sales chart" width="1600" height="1000" loading="lazy">
+                <img class="shot" data-shot="pos" src="{{ url_for('static', filename='images/projects/smartbiz-pos.webp') }}" alt="SmartBiz point of sale screen with four products in the cart" width="1600" height="1000" loading="lazy">
+                <img class="shot" data-shot="invoice" src="{{ url_for('static', filename='images/projects/smartbiz-invoice.webp') }}" alt="SmartBiz invoice showing paid amount and remaining balance" width="1400" height="1120" loading="lazy">
+                <img class="shot" data-shot="reports" src="{{ url_for('static', filename='images/projects/smartbiz-reports.webp') }}" alt="SmartBiz reports with net sales, purchases, expenses and stock levels" width="1600" height="1000" loading="lazy">
+                <div class="live-toast" aria-hidden="true"><span class="dot dot-live"></span><span class="live-toast-text">New sale saved: Rs 2,450</span></div>
+              </div>
+            </div>
+            <div class="device-phone" aria-hidden="true">
+              <img src="{{ url_for('static', filename='images/projects/smartbiz-mobile.webp') }}" alt="" width="420" height="840" loading="lazy">
+            </div>
+            <div class="shot-tabs" role="tablist" aria-label="SmartBiz screens">
+              <button role="tab" aria-selected="true" data-target="dashboard">Dashboard</button>
+              <button role="tab" aria-selected="false" data-target="pos">Point of sale</button>
+              <button role="tab" aria-selected="false" data-target="invoice">Invoice</button>
+              <button role="tab" aria-selected="false" data-target="reports">Reports</button>
+            </div>
+          </div>
+
+          <div class="case-body">
+            <p class="case-status"><span class="dot dot-live" aria-hidden="true"></span>Live in production</p>
+            <h3 id="smartbiz-title">SmartBiz</h3>
+            <p class="case-lead">Point of sale and business management for shops. One account runs sales, stock, purchases, customer credit, expenses and staff, on a laptop at the counter or on the owner's phone.</p>
+
+            <h4>How it works</h4>
+            <ol class="steps">
+              <li><b>Owner signs up</b> and gets a private business workspace, then adds staff as manager, cashier or staff with their own permissions.</li>
+              <li><b>Products and purchases</b> keep stock correct by themselves: buying from a supplier adds stock, every sale removes it, and low items raise an alert.</li>
+              <li><b>The cashier sells</b> by search or barcode, with discounts and part payments. Anything unpaid goes to that customer's ledger, and the bill can be printed or reopened to add items later.</li>
+              <li><b>The owner sees the business</b> in daily summaries, profit and loss and reports, with encrypted backups and an Excel export of every record.</li>
+            </ol>
+
+            <ul class="case-points">
+              <li>Data of each business is fully separated, with tests that prove it</li>
+              <li>Login lockout, CSRF protection and security headers</li>
+              <li>Installs on Android as an app (PWA and Play Store package)</li>
+              <li>25 automated tests run on every push</li>
+            </ul>
+
+            <ul class="chips" aria-label="Built with">
+              <li>Python</li><li>Flask</li><li>PostgreSQL</li><li>JavaScript</li><li>Docker</li><li>Render</li><li>PWA</li>
+            </ul>
+            <div class="case-links">
+              <a class="btn btn-primary" href="https://smartbiz-er4j.onrender.com" target="_blank" rel="noopener">Open live app</a>
+              <a class="btn btn-ghost" href="https://github.com/Alihaider0055/SmartBiz" target="_blank" rel="noopener">
+                <img src="{{ url_for('static', filename='icons/tech/github.svg') }}" alt="" width="18" height="18">Code on GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Airplane -->
+        <article class="case case-flip" aria-labelledby="aviation-title">
+          <div class="case-visual">
+            <div class="radar-panel" role="img" aria-label="Airplane monitoring dashboard: a map with three flights moving along their routes and a list of their status">
+              <div class="radar-top" aria-hidden="true">
+                <span class="radar-title">Flight monitor</span>
+                <span class="radar-live"><span class="dot dot-live"></span>Tracking 3 flights</span>
+              </div>
+              <div class="radar-body" aria-hidden="true">
+                <svg class="flight-map" viewBox="0 0 600 340">
+                  <defs>
+                    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#1c2c4d" stroke-width=".8"/></pattern>
+                    <radialGradient id="sweep" cx="0" cy="0" r="1"><stop offset="0" stop-color="#3aa0ff" stop-opacity=".45"/><stop offset="1" stop-color="#3aa0ff" stop-opacity="0"/></radialGradient>
+                    <path id="r1" d="M40 270 C150 230 170 90 300 120 S470 260 570 90"/>
+                    <path id="r2" d="M50 60 C170 140 260 40 380 90 S500 210 570 280"/>
+                    <path id="r3" d="M560 180 C450 150 380 250 260 230 S90 150 40 170"/>
+                  </defs>
+                  <rect width="600" height="340" fill="url(#grid)"/>
+                  <g class="radar-sweep"><path d="M300 170 L300 -30 A200 200 0 0 1 473 70 Z" fill="url(#sweep)"/></g>
+                  <circle cx="300" cy="170" r="70" fill="none" stroke="#1c2c4d"/>
+                  <circle cx="300" cy="170" r="140" fill="none" stroke="#1c2c4d"/>
+                  <use href="#r1" fill="none" stroke="#3aa0ff" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8"/>
+                  <use href="#r2" fill="none" stroke="#7cc4ff" stroke-opacity=".45" stroke-width="2" stroke-dasharray="6 8"/>
+                  <use href="#r3" fill="none" stroke="#f5b547" stroke-opacity=".6" stroke-width="2" stroke-dasharray="6 8"/>
+                  <g fill="#e8eefc" font-family="Inter, sans-serif" font-size="11">
+                    <circle cx="40" cy="270" r="4" fill="#3aa0ff"/><text x="22" y="292">LHE</text>
+                    <circle cx="570" cy="90" r="4" fill="#3aa0ff"/><text x="552" y="78">DXB</text>
+                    <circle cx="50" cy="60" r="4" fill="#7cc4ff"/><text x="36" y="48">ISB</text>
+                    <circle cx="570" cy="280" r="4" fill="#7cc4ff"/><text x="552" y="302">KHI</text>
+                    <circle cx="40" cy="170" r="4" fill="#f5b547"/><text x="22" y="192">MUX</text>
+                  </g>
+                  <g class="plane"><path d="M0 -9 L3 -1 L10 3 L10 5 L3 3 L2 9 L-2 9 L-3 3 L-10 5 L-10 3 L-3 -1Z" fill="#e8eefc"/><animateMotion dur="14s" repeatCount="indefinite" rotate="auto"><mpath href="#r1"/></animateMotion></g>
+                  <g class="plane"><path d="M0 -9 L3 -1 L10 3 L10 5 L3 3 L2 9 L-2 9 L-3 3 L-10 5 L-10 3 L-3 -1Z" fill="#e8eefc"/><animateMotion dur="18s" begin="-6s" repeatCount="indefinite" rotate="auto"><mpath href="#r2"/></animateMotion></g>
+                  <g class="plane"><path d="M0 -9 L3 -1 L10 3 L10 5 L3 3 L2 9 L-2 9 L-3 3 L-10 5 L-10 3 L-3 -1Z" fill="#f5b547"/><animateMotion dur="22s" begin="-3s" repeatCount="indefinite" rotate="auto"><mpath href="#r3"/></animateMotion></g>
+                </svg>
+                <ul class="flight-list">
+                  <li><b>PK 203</b><span>LHE to DXB</span><em class="ok">On time</em></li>
+                  <li><b>PK 308</b><span>ISB to KHI</span><em class="ok">Cruising</em></li>
+                  <li><b>PK 761</b><span>MUX to LHE</span><em class="warn">Delayed 18 min</em></li>
+                </ul>
+              </div>
+              <p class="radar-alert" aria-hidden="true"><b>Alert</b> PK 761 is behind schedule. Operators notified.</p>
+            </div>
+            <p class="visual-note">Interface illustration with sample flights</p>
+          </div>
+
+          <div class="case-body">
+            <p class="case-status"><span class="dot dot-done" aria-hidden="true"></span>Completed project</p>
+            <h3 id="aviation-title">Airplane Monitoring System</h3>
+            <p class="case-lead">A control-room style dashboard that tracks flights on a live map and tells operators, at a glance, which flights are on time and which need attention.</p>
+
+            <h4>How it works</h4>
+            <ol class="steps">
+              <li><b>Flight data comes in</b> for every aircraft: position, altitude, speed and schedule.</li>
+              <li><b>The system works out each flight's status</b>, its expected arrival time, and whether it is late or off its planned route.</li>
+              <li><b>The live map</b> draws each route and moves the aircraft markers as new positions arrive.</li>
+              <li><b>The alert panel</b> raises delays and deviations right away, so operators can act before a small problem becomes a big one.</li>
+            </ol>
+
+            <ul class="chips" aria-label="Topics">
+              <li>Real-time data</li><li>Map visualization</li><li>Alerts</li><li>Dashboard UI</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- STACK ------------------------------------------------------------ -->
+    <section class="section section-stack" id="stack" aria-labelledby="stack-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="stack-title">Languages and tools</h2>
+          <p>What I use to take a product from the first table in the database to a live app on a phone.</p>
+        </header>
+        <div class="stack-groups">
+          <section class="stack-group" aria-labelledby="sg-lang">
+            <h3 id="sg-lang">Languages</h3>
+            <ul class="logo-grid">
+              <li><img src="{{ url_for('static', filename='icons/tech/python.svg') }}" alt="" width="40" height="40"><span>Python</span></li>
+              <li><img src="{{ url_for('static', filename='icons/tech/javascript.svg') }}" alt="" width="40" height="40"><span>JavaScript</span></li>
+              <li><img src="{{ url_for('static', filename='icons/tech/html5.svg') }}" alt="" width="40" height="40"><span>HTML5</span></li>
+              <li><img src="{{ url_for('static', filename='icons/tech/css3.svg') }}" alt="" width="40" height="40"><span>CSS3</span></li>
+              <li><img src="{{ url_for('static', filename='icons/tech/postgresql.svg') }}" alt="" width="40" height="40"><span>SQL</span></li>
+            </ul>
+          </section>
+          <section class="stack-group" aria-labelledby="sg-fw">
+            <h3 id="sg-fw">Frameworks and databases</h3>
+            <ul class="logo-grid">
+              <li><img src="{{ url_for('static', filename='icons/tech/flask.svg') }}" alt="" width="40" height="40"><span>Flask</span></li>
+              <li><img src="{{ url_for('static', filename='icons/tech/postgresql.svg') }}" alt="" width="40" height="40"><span>PostgreSQL</span></li>
+              <li><img src="{{ url_for('static', filename='icons/tech/mysql.svg') }}" alt="" width="40" height="40"><span>MySQL</span></li>
+            </ul>
+          </section>
+          <section class="stack-group" aria-labelledby="sg-tools">
+            <h3 id="sg-tools">Tools and deployment</h3>
+            <ul class="logo-grid">
+              <li><img src="{{ url_for('static', filename='icons/tech/git.svg') }}" alt="" width="40" height="40"><span>Git</span></li>
+              <li><img src="{{ url_for('static', filename='icons/tech/github.svg') }}" alt="" width="40" height="40"><span>GitHub</span></li>
+              <li><img src="{{ url_for('static', filename='icons/tech/docker.svg') }}" alt="" width="40" height="40"><span>Docker</span></li>
+              <li><img src="{{ url_for('static', filename='icons/tech/vscode.svg') }}" alt="" width="40" height="40"><span>VS Code</span></li>
+              <li><img src="{{ url_for('static', filename='icons/social/render.svg') }}" alt="" width="40" height="40"><span>Render</span></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEXT -------------------------------------------------------------- -->
+    <section class="section" id="next" aria-labelledby="next-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="next-title">What I'm building next</h2>
+          <p>Two AI projects in planning. They are not released yet.</p>
+        </header>
+        <div class="next-grid">
+          <article class="next-card" aria-labelledby="jarvis-title">
+            <div class="next-art jarvis-art" aria-hidden="true">
+              <div class="jarvis-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="jarvis-chat">
+                <p class="you">Make the monthly sales report and email it to my accountant.</p>
+                <p class="bot"><span>Opened SmartBiz reports</span><span>Exported December to Excel</span><span class="ask">Send to accountant@… ? Waiting for your OK</span></p>
+              </div>
+            </div>
+            <p class="case-status"><span class="dot dot-plan" aria-hidden="true"></span>In planning</p>
+            <h3 id="jarvis-title">JARVIS, an AI desktop agent</h3>
+            <p>An assistant that understands spoken or typed requests and does the work on the computer: opens apps, fills forms, finds files and runs repeat tasks. It asks before anything that sends, buys or deletes.</p>
+            <ul class="chips"><li>Python</li><li>LLM APIs</li><li>Speech to text</li><li>Desktop automation</li></ul>
+          </article>
+
+          <article class="next-card" aria-labelledby="traffic-title">
+            <div class="next-art traffic-art" aria-hidden="true">
+              <svg viewBox="0 0 320 180">
+                <rect width="320" height="180" fill="#081227"/>
+                <path d="M110 180 L150 40 L170 40 L210 180Z" fill="#0f1d3a"/>
+                <path d="M160 170 V150 M160 130 V110 M160 90 V75 M160 62 V52" stroke="#f5b547" stroke-width="2" stroke-dasharray="1 0"/>
+                <g class="car car-a"><rect x="118" y="120" width="30" height="20" rx="4" fill="#7cc4ff"/><rect class="box" x="112" y="114" width="42" height="32" fill="none" stroke="#3aa0ff" stroke-width="1.5"/><text x="112" y="110" fill="#3aa0ff" font-size="8" font-family="Inter, sans-serif">car 0.97</text></g>
+                <g class="car car-b"><rect x="170" y="80" width="22" height="15" rx="3" fill="#e8eefc"/><rect class="box" x="165" y="75" width="32" height="25" fill="none" stroke="#f87171" stroke-width="1.5"/><text x="165" y="71" fill="#f87171" font-size="8" font-family="Inter, sans-serif">red light</text></g>
+                <circle cx="290" cy="22" r="5" fill="#f87171" class="rec"/><text x="250" y="25" fill="#e8eefc" font-size="8" font-family="Inter, sans-serif">CAM 04</text>
+              </svg>
+            </div>
+            <p class="case-status"><span class="dot dot-plan" aria-hidden="true"></span>In planning</p>
+            <h3 id="traffic-title">Nigehbaan, AI traffic monitoring</h3>
+            <p>Reads road camera video, detects vehicles, spots violations such as red-light jumping and wrong-way driving, reads the number plate, and logs each case with a picture on a review dashboard.</p>
+            <ul class="chips"><li>Python</li><li>OpenCV</li><li>YOLO object detection</li><li>PostgreSQL</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ------------------------------------------------------------ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div>
+          <h2 id="about-title">About me</h2>
+          <p class="about-lead">I'm a BS Software Engineering student at the Islamia University of Bahawalpur who likes shipping things people actually use.</p>
+          <p>My favourite work sits where the database meets the screen: designing tables that stay correct, writing the backend logic around them, and building interfaces that a busy shopkeeper can use without training. I deploy what I build, write tests for it, and keep improving it after launch.</p>
+        </div>
+        <ol class="timeline" aria-label="Education and milestones">
+          <li><span class="t-year">2024</span><div><b>Started BS Software Engineering</b><p>The Islamia University of Bahawalpur, expected 2028</p></div></li>
+          <li><span class="t-year">2026</span><div><b>Launched SmartBiz</b><p>Live POS and business app, installable on Android</p></div></li>
+          <li><span class="t-year">Now</span><div><b>Freelancing on Fiverr</b><p>Python backends, REST APIs and databases for clients</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT ---------------------------------------------------------- -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div>
+          <h2 id="contact-title">Let's build something</h2>
+          <p class="contact-lead">Tell me about your idea, your job opening or your project, and I will get back to you.</p>
+          <ul class="contact-list">
+            <li>
+              <a href="https://wa.me/923315313694?text=Hi%20Ali%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener">
+                <img src="{{ url_for('static', filename='icons/social/whatsapp.svg') }}" alt="" width="22" height="22">
+                <span><b>WhatsApp</b><small>+92 331 5313694</small></span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:reyankhandawar555@gmail.com">
+                <img src="{{ url_for('static', filename='icons/social/gmail.svg') }}" alt="" width="22" height="22">
+                <span><b>Email</b><small>reyankhandawar555@gmail.com</small></span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/ali-haider-416760267/" target="_blank" rel="noopener">
+                <img src="{{ url_for('static', filename='icons/social/linkedin.svg') }}" alt="" width="22" height="22">
+                <span><b>LinkedIn</b><small>Ali Haider</small></span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/Alihaider0055" target="_blank" rel="noopener">
+                <img src="{{ url_for('static', filename='icons/tech/github.svg') }}" alt="" width="22" height="22">
+                <span><b>GitHub</b><small>Alihaider0055</small></span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.fiverr.com/reyankhan555" target="_blank" rel="noopener">
+                <img src="{{ url_for('static', filename='icons/social/fiverr.svg') }}" alt="" width="22" height="22">
+                <span><b>Fiverr</b><small>Hire me for a project</small></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3>Send a message</h3>
+          <label for="cf-name">Your name</label>
+          <input id="cf-name" name="name" autocomplete="name" required maxlength="80">
+          <label for="cf-msg">Message</label>
+          <textarea id="cf-msg" name="message" rows="5" required maxlength="1500" placeholder="I need a website for my shop..."></textarea>
+          <p class="form-error" id="cf-error" role="alert" hidden>Please write your name and a message.</p>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-whatsapp" data-via="whatsapp">
+              <img src="{{ url_for('static', filename='icons/social/whatsapp.svg') }}" alt="" width="18" height="18">Send on WhatsApp
+            </button>
+            <button type="submit" class="btn btn-ghost" data-via="email">Send by email</button>
+          </div>
+          <p class="form-note">Opens WhatsApp or your email app with the message ready to send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">AH</span><span class="brand-name">Ali Haider</span></a>
+      <p>© <span id="year">2026</span> Ali Haider. Built with Flask.</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/923315313694?text=Hi%20Ali%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener" aria-label="Chat with Ali on WhatsApp">
+    <img src="{{ url_for('static', filename='icons/social/whatsapp.svg') }}" alt="" width="28" height="28">
+  </a>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}?v=4" defer></script>
+</body>
+</html>
