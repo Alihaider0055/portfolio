@@ -71,7 +71,7 @@
       s.classList.remove('is-active');
       if (s.dataset.shot === target) { void s.offsetWidth; s.classList.add('is-active'); }
     });
-    if (toast && !reduceMotion) {
+    if (toast) {
       toastText.textContent = toastMessages[target] || '';
       toast.classList.remove('is-in'); void toast.offsetWidth; toast.classList.add('is-in');
     }
@@ -90,10 +90,8 @@
   });
   if (tabs.length) {
     show(0);
-    if (!reduceMotion) {
-      tabList.classList.add('is-auto');
-      autoplay = setInterval(() => show(current + 1), 4500);
-    }
+    tabList.classList.add('is-auto');
+    autoplay = setInterval(() => show(current + 1), 4500);
   }
 
   // Skill logos: number them for the one-by-one entrance, start when the section is on screen
@@ -109,9 +107,6 @@
       stackGroups.classList.add('is-visible');
     }
   }
-
-  // Stop SVG plane animation for people who prefer less motion
-  if (reduceMotion) document.querySelectorAll('svg').forEach((svg) => svg.pauseAnimations && svg.pauseAnimations());
 
   // Contact form: opens WhatsApp or the email app with the message filled in
   const form = document.getElementById('contactForm');
